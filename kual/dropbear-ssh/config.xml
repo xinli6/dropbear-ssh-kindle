@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extension>
+  <information>
+    <name>Dropbear SSH</name>
+    <version>2024.86</version>
+    <author>xinli6</author>
+    <id>dropbear-ssh</id>
+  </information>
+  <menus>
+    <menu type="json" dynamic="true">menu.json</menu>
+  </menus>
+</extension>

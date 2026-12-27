@@ -1,0 +1,16 @@
+{
+  "items": [
+    {
+      "name": "Dropbear SSH",
+      "priority": 1,
+      "items": [
+        {
+          "name": "打开 Dropbear SSH 管理界面",
+          "priority": 1,
+          "action": "bin/start.sh",
+          "exitmenu": false
+        }
+      ]
+    }
+  ]
+}
