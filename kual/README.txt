@@ -28,7 +28,7 @@ Dropbear SSH + SFTP for Kindle (通用静态版)
 - 打开应用自动启动 SSH + SFTP 服务并放行 Wi-Fi 防火墙 22 端口。
 - 手机扫码界面二维码（或浏览器访问 http://<Kindle IP>:2280）可一键复制 SSH 登录命令、密码和 SFTP 地址。
 - 点击「后台运行并退出」会干净回到 Kindle 主页并在后台保持 SSH/SFTP 运行；不用时再次打开点「停止 SSH 服务」即可关闭省电。
-- iPhone 推荐使用 Documents by Readdle 或 UniFiles（免费支持同时保存多台 Kindle 的 SFTP 连接）；MacBook 可直接用终端 scp 或 FileZilla / Cyberduck。
+- iPhone 推荐使用 UniFiles（纯免费无广告、不限多台 Kindle 连接）或 Documents by Readdle；MacBook 可直接用终端 scp 或 FileZilla / Cyberduck。
 
 卸载方法
 --------

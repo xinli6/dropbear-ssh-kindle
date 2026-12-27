@@ -29,7 +29,7 @@
 
 ## 客户端推荐
 - **MacBook**：系统终端 `ssh root@<IP>` / `scp`，或免费图形客户端 **Cyberduck** / **FileZilla**（SFTP）
-- **iPhone**：**Documents by Readdle**（免费支持多设备 SFTP + 解压）或 **UniFiles**（纯免费无广告不限连接数），也兼容 **Owlfiles**
+- **iPhone**：推荐使用 **UniFiles**（纯免费无广告、不限多台 SFTP 连接数）或 **Documents by Readdle**（免费支持多设备 SFTP + 解压）
 
 ## 卸载方法
 删除 Kindle 根目录下的以下 2 项即可彻底卸载：
